@@ -2,6 +2,8 @@
 
 WPF control libraries, custom control templates, MVVM bindings, and shared GUI styles.
 
+* **Target Framework:** `net8.0-windows`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 
