@@ -1,5 +1,3 @@
-# DiGi.UI.WPF Wiki
-
 WPF control libraries, custom control templates, MVVM bindings, and shared GUI styles.
 
 * **Target Framework:** `net8.0-windows`
